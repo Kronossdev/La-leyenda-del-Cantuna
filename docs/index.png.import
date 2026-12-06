@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c1py6gq1u66l6"
-path="res://.godot/imported/Juego Cantuña.apple-touch-icon.png-aab5102202f95c3b98fec3cd44a9c3c1.ctex"
+uid="uid://bmm1w70856t53"
+path="res://.godot/imported/index.png-0c78d14d192abe5f22f8c25928ca1ab8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://docs/Juego Cantuña.apple-touch-icon.png"
-dest_files=["res://.godot/imported/Juego Cantuña.apple-touch-icon.png-aab5102202f95c3b98fec3cd44a9c3c1.ctex"]
+source_file="res://docs/index.png"
+dest_files=["res://.godot/imported/index.png-0c78d14d192abe5f22f8c25928ca1ab8.ctex"]
 
 [params]
 

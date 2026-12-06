@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqnr307b07t1w"
-path="res://.godot/imported/Juego Cantuña.png-f1008c1d746981175890bc2de5a89702.ctex"
+uid="uid://d1vne3fi8toyy"
+path="res://.godot/imported/index.icon.png-b92c9a802ad4b78e247784454a6b506f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Juego Cantuña.png"
-dest_files=["res://.godot/imported/Juego Cantuña.png-f1008c1d746981175890bc2de5a89702.ctex"]
+source_file="res://docs/index.icon.png"
+dest_files=["res://.godot/imported/index.icon.png-b92c9a802ad4b78e247784454a6b506f.ctex"]
 
 [params]
 
