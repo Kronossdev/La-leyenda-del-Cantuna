@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cvuggataehqxb" path="res://scripts/menu_principal.gd" id="1_3bfcq"]
 [ext_resource type="Texture2D" uid="uid://kn4ixsspkh8l" path="res://assets/Sprites/S-Menú.png" id="1_7pspv"]
 [ext_resource type="AudioStream" uid="uid://r4bwe68jibui" path="res://assets/Sounds/Calabozo de Píxeles (Mysterious Mix).mp3" id="3_ltmtt"]
+[ext_resource type="Texture2D" uid="uid://3xtwf0c6y3oo" path="res://assets/Sprites/Title Game.png" id="4_hagvj"]
 
 [node name="MenúPrincipal" type="Control" unique_id=379631924]
 layout_mode = 3
@@ -102,14 +103,11 @@ text = "Cerrar"
 stream = ExtResource("3_ltmtt")
 autoplay = true
 
-[node name="Title" type="Label" parent="." unique_id=1638089900]
+[node name="TitleGame" type="TextureRect" parent="." unique_id=192306757]
 layout_mode = 0
-offset_left = 93.0
-offset_top = -21.0
-offset_right = 375.0
-offset_bottom = 90.0
-theme_override_font_sizes/font_size = 25
-text = "La leyenda del Cantuña
-"
-horizontal_alignment = 1
-vertical_alignment = 1
+offset_left = 138.99998
+offset_top = -10.999999
+offset_right = 1515.0
+offset_bottom = 757.0
+scale = Vector2(0.15412958, 0.13668618)
+texture = ExtResource("4_hagvj")
