@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://vxf8eryhab2c"
+path="res://.godot/imported/Meleé Sound.mp3-01601318d9fb1aabdf56e58b35b94e2a.mp3str"
+
+[deps]
+
+source_file="res://assets/Sounds/Meleé Sound.mp3"
+dest_files=["res://.godot/imported/Meleé Sound.mp3-01601318d9fb1aabdf56e58b35b94e2a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://dmq28ttoh0fhn"]
+
+[ext_resource type="Script" uid="uid://cwvpmdkxgkour" path="res://scripts/weapon.gd" id="1_twql5"]
+[ext_resource type="Texture2D" uid="uid://c0rmyo3cyop58" path="res://assets/Sprites/Weapons/Weapon-lanza.png" id="1_vu4mc"]
+[ext_resource type="Texture2D" uid="uid://1j00yvqv1ckg" path="res://assets/Sprites/Weapons/A-Lanza.png" id="3_qs8oj"]
+[ext_resource type="AudioStream" uid="uid://vxf8eryhab2c" path="res://assets/Sounds/Meleé Sound.mp3" id="4_e0vjf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e0vjf"]
+atlas = ExtResource("3_qs8oj")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vpo8f"]
+atlas = ExtResource("3_qs8oj")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3v75i"]
+atlas = ExtResource("3_qs8oj")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1pj2v"]
+atlas = ExtResource("3_qs8oj")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p2564"]
+atlas = ExtResource("3_qs8oj")
+region = Rect2(512, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ooq2c"]
+atlas = ExtResource("3_qs8oj")
+region = Rect2(640, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u1jeo"]
+atlas = ExtResource("3_qs8oj")
+region = Rect2(768, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ahrxe"]
+atlas = ExtResource("3_qs8oj")
+region = Rect2(896, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_00bvn"]
+atlas = ExtResource("3_qs8oj")
+region = Rect2(1024, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5yc4p"]
+atlas = ExtResource("3_qs8oj")
+region = Rect2(1152, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xea1e"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e0vjf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vpo8f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3v75i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1pj2v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p2564")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ooq2c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u1jeo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ahrxe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_00bvn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5yc4p")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 16.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_igff5"]
+size = Vector2(47, 22)
+
+[node name="WeaponPivot" type="Node2D" unique_id=376383339]
+script = ExtResource("1_twql5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=287050078]
+position = Vector2(10, 0)
+texture = ExtResource("1_vu4mc")
+
+[node name="AttackSprite" type="AnimatedSprite2D" parent="." unique_id=16189761]
+visible = false
+position = Vector2(13, -9)
+sprite_frames = SubResource("SpriteFrames_xea1e")
+frame = 4
+frame_progress = 0.489771
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1501818794]
+collision_mask = 4
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=2101591490]
+position = Vector2(25.5, 0)
+shape = SubResource("RectangleShape2D_igff5")
+
+[node name="AttackSoundPlayer" type="AudioStreamPlayer2D" parent="." unique_id=754114968]
+stream = ExtResource("4_e0vjf")

@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://d1ctb0pe56m1y"]
+
+[ext_resource type="PackedScene" uid="uid://dn4mf5hbb6flm" path="res://escenas/jugador.tscn" id="1_dayui"]
+[ext_resource type="PackedScene" uid="uid://52qexiui0yqc" path="res://escenas/Mapa-Level-1.tscn" id="2_v0a8y"]
+[ext_resource type="Script" uid="uid://40jybgfc2fdi" path="res://scripts/level_victory_controller.gd" id="4_qnwci"]
+[ext_resource type="PackedScene" uid="uid://db1lxbhm2u6vh" path="res://escenas/Health_HUD.tscn" id="4_t4q8c"]
+[ext_resource type="AudioStream" uid="uid://dhj8r4bxtgum8" path="res://assets/Sounds/Penumbra en el Templo.mp3" id="5_qnwci"]
+
+[node name="Juego" type="Node2D" unique_id=325412108]
+
+[node name="Mapa-1" parent="." unique_id=1448223966 instance=ExtResource("2_v0a8y")]
+
+[node name="Jugador" parent="." unique_id=1897304783 instance=ExtResource("1_dayui")]
+position = Vector2(428, -89)
+
+[node name="Camera2D" type="Camera2D" parent="Jugador" unique_id=100017797]
+zoom = Vector2(1.5, 1.5)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=995496020]
+
+[node name="HealthHUD" parent="CanvasLayer" unique_id=1625980437 instance=ExtResource("4_t4q8c")]
+
+[node name="DeathLabel" type="Label" parent="CanvasLayer" unique_id=1863756924]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 16
+text = "MORISTE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Winlabel" type="Label" parent="CanvasLayer" unique_id=429115154]
+visible = false
+offset_left = 115.0
+offset_top = 99.0
+offset_right = 403.0
+offset_bottom = 187.0
+theme_override_font_sizes/font_size = 64
+text = "GANASTE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LevelManager" type="Node" parent="." unique_id=1275945317]
+script = ExtResource("4_qnwci")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="LevelManager" unique_id=2141146021]
+stream = ExtResource("5_qnwci")
+autoplay = true
+
+[connection signal="health_changed" from="Jugador" to="CanvasLayer/HealthHUD" method="update_hud"]

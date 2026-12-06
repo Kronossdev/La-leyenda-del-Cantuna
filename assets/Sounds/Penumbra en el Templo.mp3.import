@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dhj8r4bxtgum8"
+path="res://.godot/imported/Penumbra en el Templo.mp3-5cf509c80d8ee9f0ec8b2bc7a8897d83.mp3str"
+
+[deps]
+
+source_file="res://assets/Sounds/Penumbra en el Templo.mp3"
+dest_files=["res://.godot/imported/Penumbra en el Templo.mp3-5cf509c80d8ee9f0ec8b2bc7a8897d83.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

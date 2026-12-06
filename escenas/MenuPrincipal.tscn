@@ -1,0 +1,115 @@
+[gd_scene format=3 uid="uid://c620oqdamenxa"]
+
+[ext_resource type="Script" uid="uid://cvuggataehqxb" path="res://scripts/menu_principal.gd" id="1_3bfcq"]
+[ext_resource type="Texture2D" uid="uid://kn4ixsspkh8l" path="res://assets/Sprites/S-Menú.png" id="1_7pspv"]
+[ext_resource type="AudioStream" uid="uid://r4bwe68jibui" path="res://assets/Sounds/Calabozo de Píxeles (Mysterious Mix).mp3" id="3_ltmtt"]
+
+[node name="MenúPrincipal" type="Control" unique_id=379631924]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_3bfcq")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=244131965]
+layout_mode = 1
+offset_right = 640.0
+offset_bottom = 360.0
+scale = Vector2(0.75280344, 0.74914116)
+texture = ExtResource("1_7pspv")
+stretch_mode = 4
+
+[node name="ButtonBar" type="HBoxContainer" parent="." unique_id=1443013331]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 146.0
+offset_top = 214.0
+offset_right = 350.0
+offset_bottom = 262.0
+grow_horizontal = 2
+grow_vertical = 0
+offset_transform_enabled = true
+
+[node name="SettingsButton" type="Button" parent="ButtonBar" unique_id=1692068098]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Ajustes"
+alignment = 0
+
+[node name="PlayButton" type="Button" parent="ButtonBar" unique_id=1858048861]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "JUGAR"
+
+[node name="CreditsButton" type="Button" parent="ButtonBar" unique_id=189904797]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Créditos"
+alignment = 2
+
+[node name="SettingsPanel" type="PanelContainer" parent="." unique_id=2041434053]
+visible = false
+layout_mode = 0
+offset_left = 186.0
+offset_top = 98.0
+offset_right = 295.0
+offset_bottom = 180.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel" unique_id=902523584]
+layout_mode = 2
+
+[node name="MusicSlider" type="HSlider" parent="SettingsPanel/VBoxContainer" unique_id=1161720572]
+layout_mode = 2
+
+[node name="MusicLabel" type="Label" parent="SettingsPanel/VBoxContainer" unique_id=1848855820]
+layout_mode = 2
+text = "Música"
+
+[node name="Close" type="Button" parent="SettingsPanel/VBoxContainer" unique_id=1251661408]
+layout_mode = 2
+text = "Cerrar"
+
+[node name="CreditsPanel" type="PanelContainer" parent="." unique_id=1531141371]
+visible = false
+layout_mode = 0
+offset_left = 337.0
+offset_top = 36.0
+offset_right = 482.0
+offset_bottom = 250.0
+scale = Vector2(0.9118271, 0.8369054)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CreditsPanel" unique_id=384222112]
+layout_mode = 2
+
+[node name="Credits" type="Label" parent="CreditsPanel/VBoxContainer" unique_id=860680377]
+layout_mode = 2
+text = "Desarrolladores:
+	Aquiles Moyón
+	Geraldine León
+	Harry Reyes
+Texturas y Efectos:
+	Geraldine León
+	Harry Reyes"
+horizontal_alignment = 1
+
+[node name="Close" type="Button" parent="CreditsPanel/VBoxContainer" unique_id=759739508]
+layout_mode = 2
+text = "Cerrar"
+
+[node name="MenuMusicPlayer" type="AudioStreamPlayer2D" parent="." unique_id=127678810]
+stream = ExtResource("3_ltmtt")
+autoplay = true
+
+[node name="Title" type="Label" parent="." unique_id=1638089900]
+layout_mode = 0
+offset_left = 93.0
+offset_top = -21.0
+offset_right = 375.0
+offset_bottom = 90.0
+theme_override_font_sizes/font_size = 25
+text = "La leyenda del Cantuña
+"
+horizontal_alignment = 1
+vertical_alignment = 1
