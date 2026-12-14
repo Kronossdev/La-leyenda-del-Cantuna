@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ddq1k47t83q4w"
-path="res://.godot/imported/Tileset cinemática.png-94c2f28cfa49aecd59019a5d3c147d03.ctex"
+uid="uid://b7ykm0p7qslhj"
+path="res://.godot/imported/Cantuña Definitivo.png-7706b86fa05b0b71910fdb736657e5e0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Tilesets/Tileset cinemática.png"
-dest_files=["res://.godot/imported/Tileset cinemática.png-94c2f28cfa49aecd59019a5d3c147d03.ctex"]
+source_file="res://assets/Sprites/Cantuña Definitivo.png"
+dest_files=["res://.godot/imported/Cantuña Definitivo.png-7706b86fa05b0b71910fdb736657e5e0.ctex"]
 
 [params]
 
